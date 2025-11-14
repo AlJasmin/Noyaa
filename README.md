@@ -1,2 +1,2 @@
-# Noyaa
+# Noya
 Storytelling Project
